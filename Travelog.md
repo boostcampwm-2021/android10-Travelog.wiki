@@ -38,41 +38,11 @@ https://www.figma.com/file/CTdl5gMrRULedXTQDf9qFN/Travelog?node-id=2%3A2
 - 업무에 소요된 시간 공유
 - 어려웠던 점 공유
 
-## 협업에 필요한 것들
-### 코딩 스타일
-- XML naming
-    - xml id: tv_name, et_name
-    - CustomView
 
-- Function naming
-    - 불러올 때: loadData
-    - 생성할 때: createData
-    - 수정할 때: updateData
-    - 삭제할 때: deleteData
-    - 확인할 때: isOK(Boolean)
-    - 초기화 할 때 : initData
-    - 데이터의 종류: Enum Class
-
-### 브랜치 전략
-- Git Flow 적용
-    - Develop 브랜치 / Feature 브랜치
-    ![예시](https://user-images.githubusercontent.com/48234603/138669759-02f11ee4-a9e2-4665-9d8a-296b204c2f6f.png)
-
-### Commit Convention
-ex) `#1 [Feature] 데이터 불러오기 기능 추가`
-- Feature : 기능개발
-- Fix : 버그 수정
-- Refactor : 리팩토링
-- Test : 테스트 코드 추가
-- Docs : Readme 수정
-- Chore : 빌드 스크립트 수정, 기타 변경사항 등
-
-## 개발 환경
-- Android Studio
-    - Gradle JDK - 11
 
 
 ***
 ## 변경 이력
 - 2021-10-25 18:18 최초 작성
 - 2021-10-27 11:05 Figma 기획서 링크 추가
+- 2021-10-28 13:39 개발 환경 별도 문서로 분리
