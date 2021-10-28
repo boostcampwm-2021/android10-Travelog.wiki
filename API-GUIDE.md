@@ -68,7 +68,7 @@
 http://api.visitkorea.or.kr/openapi/service/rest/KorService/searchKeyword
 - 매개변수
 
-| 파라미터 | numOfRows | pageNo | listYN | arrange | contentTypeId | areaCode | sigunguCode | cat1 | cat2 | cat3 | keyword |
+| 매개변수 | numOfRows | pageNo | listYN | arrange | contentTypeId | areaCode | sigunguCode | cat1 | cat2 | cat3 | keyword |
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | 설명 | 한 페이지 결과 수 | 페이지 번호 | 목록 구분 | 정렬 구분 | 관광타입 ID | 지역 코드 | 시군구 코드 | 대분류 | 중분류 | 소분류 | 요청 키워드 |
 | 예시 | 10 | 1 | Y (목록) | D (생성일순) | 12 (관광지, 숙박 등) | 39 | 3 | A04 | A0401 | A04010200 | 중앙시장 |
@@ -79,6 +79,67 @@ http://api.visitkorea.or.kr/openapi/service/rest/KorService/searchKeyword
 | - | - | - | - | -  | - | - | - | - | - | - | - | - |
 | 설명 | 주소 | 상세주소 | 지역코드 | 콘텐츠ID | 콘텐츠타입ID | 이미지 | 썸네일 | X좌표 | Y좌표 | 시군구코드 | 전화번호 | 제목 |
 | 예시 | 강원도 고성군 죽왕면 심층수길 124-19 | (죽왕면) | 32 | 2360786 | 12 | ![이미지 원본](http://tong.visitkorea.or.kr/cms/resource/75/2360775_image2_1.jpg) | ![이미지 썸네일](http://tong.visitkorea.or.kr/cms/resource/75/2360775_image2_1.jpg) | 128.5216381039 | 38.3343742648 | 2 | 033-638-9900 | (주)강원심층수 |
+
+### 반복정보(상세정보)
+다양한 타입의 정보를 리스트 형태로 제공하는 기능
+
+|매개변수|numOfRows|pageNo|MobileOS|MobileApp|ServiceKey|contentId|contentTypeId|
+|---|---|---|---|---|---|---|---|
+|설명|결과 수|페이지 번호|OS 구분|서비스명|인증키|콘텐츠ID|관광타입 ID|
+|예시|10|1|AND(안드로이드)|AppTest|URL 인코딩된 인증키|2763531|28|
+
+#### 응답 데이터 예시
+```JSON
+{
+ "response": {
+  "header": {
+   "resultCode": "0000",
+   "resultMsg": "OK"
+  },
+  "body": {
+   "items": {
+    "item": [
+     {
+      "contentid": 2763531,
+      "contenttypeid": 28,
+      "fldgubun": 2,
+      "infoname": "이용요금",
+      "infotext": "40,000원 ~ 50,000원<br>※ 이용요금은 변동될 수 있으므로 홈페이지 참조 또는 전화 문의 요망\n\n",
+      "serialnum": 0
+     },
+     {
+      "contentid": 2763531,
+      "contenttypeid": 28,
+      "fldgubun": 2,
+      "infoname": "대여안내",
+      "infotext": "텐트,릴선,화로대,난방기구,식기,침낭\n",
+      "serialnum": 1
+     },
+     {
+      "contentid": 2763531,
+      "contenttypeid": 28,
+      "fldgubun": 3,
+      "infoname": "부대시설",
+      "infotext": "전기,무선인터넷,장작판매,온수,물놀이장,놀이터\n",
+      "serialnum": 2
+     },
+     {
+      "contentid": 2763531,
+      "contenttypeid": 28,
+      "fldgubun": 3,
+      "infoname": "주요시설",
+      "infotext": "소화기:10\n",
+      "serialnum": 3
+     }
+    ]
+   },
+   "numOfRows": 50,
+   "pageNo": 1,
+   "totalCount": 4
+  }
+ }
+}
+```
 
 
 ### 코드 표
@@ -124,3 +185,4 @@ http://api.visitkorea.or.kr/openapi/service/rest/KorService/searchKeyword
 ***
 ## 변경 이력
 - 2021-10-28 16:50 최초 작성
+- 2021-10-28 16:57 반복정보 항목 추가
