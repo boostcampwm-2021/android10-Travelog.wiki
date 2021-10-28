@@ -1,11 +1,16 @@
-# Welcome to TheQuietz WIKI!!
+# Welcome to Travelog WIKI!!
 ## Members
 | K014 | K035 | K037 | K043 | K058 |
 | ---- | ---- | ---- | ---- | ---- | 
 | 김혜련 | 양철주 | 이노원 | 이승수 | 최재영 |
 
 ## 기획
+### 프로토타입
+https://www.figma.com/file/CTdl5gMrRULedXTQDf9qFN/Travelog?node-id=2%3A1
+### 기획서
 https://www.figma.com/file/CTdl5gMrRULedXTQDf9qFN/Travelog?node-id=2%3A2
+### BackLog
+https://docs.google.com/spreadsheets/d/1UiRq6OGraDb5Sh_aJBq2KBqGeNkcAnVD2nxQRc9Y9ek/edit?usp=sharing
 
 ## 그라운드 룰
 ### 시간 약속 
@@ -46,3 +51,4 @@ https://www.figma.com/file/CTdl5gMrRULedXTQDf9qFN/Travelog?node-id=2%3A2
 - 2021-10-25 18:18 최초 작성
 - 2021-10-27 11:05 Figma 기획서 링크 추가
 - 2021-10-28 13:39 개발 환경 별도 문서로 분리
+- 2021-10-28 17:00 Figma 프로토타입 및 Backlog 링크 추가
