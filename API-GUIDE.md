@@ -123,6 +123,4 @@ http://api.visitkorea.or.kr/openapi/service/rest/KorService/searchKeyword
 
 ***
 ## 변경 이력
-- 2021-10-25 18:18 최초 작성
-- 2021-10-27 11:05 Figma 기획서 링크 추가
-- 2021-10-28 13:39 개발 환경 별도 문서로 분리
+- 2021-10-28 16:50 최초 작성
