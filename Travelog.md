@@ -1,4 +1,3 @@
-# Welcome to Travelog WIKI!!
 ## Members
 | K014 | K035 | K037 | K043 | K058 |
 | ---- | ---- | ---- | ---- | ---- | 
